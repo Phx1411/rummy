@@ -6,12 +6,12 @@
   <title>Rummy Engine V3</title>
   <style>
     * { box-sizing: border-box; user-select: none; -webkit-user-select: none; font-family: system-ui, monospace; }
-    body { margin: 0; background: #0d1117; color: #e6edf3; height: 100vh; overflow: hidden; }
+    body { margin: 0; background: #0d1117; color: #e6edf3; height: 100dvh; overflow-y: auto; }
 
     /* SETUP SCREEN */
     #setup-screen {
       display: flex; flex-direction: column; justify-content: space-between;
-      height: 100vh; padding: 12px; max-width: 480px; margin: 0 auto;
+      min-height: 100dvh; padding: 12px 12px 24px 12px; max-width: 480px; margin: 0 auto;
     }
     .top-bar { display: flex; justify-content: space-between; gap: 6px; }
     .panel {
@@ -51,7 +51,7 @@
 
     /* POCKET MODE OLED */
     #pocket-screen {
-      display: none; flex-direction: column; height: 100vh; background: #000000;
+      display: none; flex-direction: column; height: 100dvh; background: #000000;
       touch-action: none; max-width: 480px; margin: 0 auto; position: relative;
       border-left: 1px solid #161b22; border-right: 1px solid #161b22;
     }
